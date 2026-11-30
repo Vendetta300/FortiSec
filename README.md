@@ -70,14 +70,10 @@ python3 --version
 ## Install
 
 ```bash
-git clone <repository-url>
-cd <repository-folder>
+git clone https://github.com/Vendetta300/FortiSec.git
+cd FortiSec
 ```
 
-(Replace `<repository-url>` with the actual address. Once cloned, the tool is
-ready — there is nothing to build or install.)
-
----
 
 ## The files it scans
 
